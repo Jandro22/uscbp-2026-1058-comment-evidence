@@ -10,7 +10,7 @@ from scipy import stats
 ROOT = Path(__file__).resolve().parent.parent
 A, OUT = ROOT / "analysis", ROOT / "figures"; OUT.mkdir(exist_ok=True)
 BLUE, ORANGE, INK, MUTED, GRID = "#1757ac", "#f47230", "#1a1a1a", "#666666", "#e3e6ea"
-plt.rcParams.update({"font.family": "Arial", "font.size": 8.5, "svg.fonttype": "none",
+plt.rcParams.update({"font.family": "Arial", "font.size": 8.5, "svg.fonttype": "none", "svg.hashsalt": "uscbp-2026-1058",
                      "axes.edgecolor": MUTED, "axes.labelcolor": INK, "xtick.color": MUTED, "ytick.color": INK,
                      "axes.spines.top": False, "axes.spines.right": False})
 
@@ -32,7 +32,7 @@ for _, r in g.iterrows():
     if r.partner in ("China", "Germany", "Mexico"):
         ax.text(r.flag_level + 0.8, i - h / 2, f"{r.flag_level:.1f}", va="center", fontsize=7.5, color=INK)
 ax.legend(loc="lower right", frameon=False, fontsize=7.8)
-fig.tight_layout(); fig.savefig(OUT / "fig1_placebo_flag_rates.svg"); fig.savefig(OUT / "fig1_placebo_flag_rates.png", dpi=300)
+fig.tight_layout(); fig.savefig(OUT / "fig1_placebo_flag_rates.svg", metadata={"Date": None}); fig.savefig(OUT / "fig1_placebo_flag_rates.png", dpi=300)
 
 # Figure 2
 c = pd.read_csv(A / "H1_gap_shift_vs_duty_change.csv"); c = c[c.partner == "China"]
@@ -52,5 +52,5 @@ ax.yaxis.grid(True, color=GRID, linewidth=0.6); ax.set_axisbelow(True)
 ax.text(0.99, 0.97, f"Slope {abs(b[1]):.3f} per point (SE {se:.3f}), n = {n}", transform=ax.transAxes,
         ha="right", va="top", fontsize=8, color=INK)
 ax.legend(loc="lower right", frameon=False, fontsize=7.8)
-fig.tight_layout(); fig.savefig(OUT / "fig2_china_dose_response.svg"); fig.savefig(OUT / "fig2_china_dose_response.png", dpi=300)
+fig.tight_layout(); fig.savefig(OUT / "fig2_china_dose_response.svg", metadata={"Date": None}); fig.savefig(OUT / "fig2_china_dose_response.png", dpi=300)
 print(f"slope {b[1]:.5f} se {se:.5f} n {n}; x range {x.min():.1f}..{x.max():.1f}; y range {yv.min():.2f}..{yv.max():.2f}")
