@@ -1,12 +1,14 @@
+<div class="eyebrow">Before U.S. Customs and Border Protection · Department of Homeland Security</div>
+
 # Comment on Heightened Import Disclosures for Supply Chain Visibility
 
+<div class="meta" markdown="1">
 **Docket:** USCBP-2026-1058 · RIN 1685-AA47 · Advance notice of proposed rulemaking, 91 FR 56408 (September 2, 2026); comment period extended to January 15, 2027, 91 FR 76652  
 **Submitted by:** Alejandro Grenier, independent researcher  
-**Date:** December 6, 2026
+**Date:** December 6, 2026  
+</div>
 
 *The views in this comment are my own and do not represent any employer, university, or government organization.*
-
----
 
 ## Summary
 
@@ -27,7 +29,6 @@ The recommendations that follow from these findings are listed at the start of e
 
 I read all 166 comments posted to the docket as of December 6, 2026, including their attachments. Where another commenter has already made a point, I name the comment and add only what is new. No other comment computes an export–import gap, tests a flagging rule, compares sampling designs, or reports identifier coverage by country, so those analyses are the core of this one. Each factual claim is tagged in the repository's verification log as checked against a primary source, taken from a secondary source, or unverified. Only checked claims appear here, except where the text says otherwise.
 
----
 
 ## 1. Comparing export and import values (Q1, Q10, Q11, Q20–21)
 
@@ -58,6 +59,8 @@ The test is selectivity. How much more often does each rule flag China after 201
 
 A placebo ranking makes the same point. Applying the change rule at 25 percent to every partner, China's flag rate of 47.8 percent is more than twice that of the next country, Cambodia (22.9 percent). All other partners fall between 2.1 and 16.1 percent. Under the level rule, the next-highest countries after China are Germany and Mexico, two partners with no particular reason to be suspected, which is what a rule driven by structural gaps would produce. I note without drawing any conclusion that comment 0153 reports an affirmative circumvention determination involving Cambodia.
 
+<figure><img src="../figures/fig1_placebo_flag_rates.svg" alt="Flag rates by partner under the change and level rules"><figcaption><b>Figure 1.</b> Share of each partner’s 2019–2024 chapter-years flagged at a 25 percent threshold. The change rule ranks China first by a wide margin; under the level rule the next-highest partners are Germany and Mexico. Source: UN Comtrade, author’s calculations (<code>analysis/G3_per_partner_flag_rates_25pct.csv</code>).</figcaption></figure>
+
 This is a test of selectivity, not accuracy. There is no ground truth on evasion. Comparison partners may themselves include evasion, which would understate the change rule's advantage. China's shift also reflects factors other than tariffs, as the next subsection shows. Excluding Malaysia, whose gap is the most likely to be a recording artifact, barely changes the result (5.6 becomes 5.8 at the 25 percent threshold).
 
 ### 1.4 The China shift is not concentrated where tariffs rose
@@ -73,6 +76,8 @@ China's chapter gaps fell by an average of 0.23 log points against their own 201
 | Duty level instead of duty change | +0.001 | 0.004 | 74 |
 | 2025 shift vs. 2025 duty change | −0.006 | 0.005 | 72 |
 
+<figure><img src="../figures/fig2_china_dose_response.svg" alt="China chapter gap shift against duty increase"><figcaption><b>Figure 2.</b> China’s 74 HS chapters: change in the export–import gap against the chapter’s own 2015–2017 baseline, plotted against the change in effective duty rate. The fitted line is flat; the shaded area is the 95 percent confidence band. Source: UN Comtrade and Census Bureau, author’s calculations (<code>analysis/H1_gap_shift_vs_duty_change.csv</code>).</figcaption></figure>
+
 Only the 2025 estimate has the negative sign that tariff-driven under-recording would produce. It is not statistically distinguishable from zero, and 2025 values are the most likely to be revised. In 2025, China's chapter duty rates stood an average of 32.9 points above their 2015–2017 levels, and its chapter gaps averaged 0.42 log points below baseline, so a dose effect may be emerging, and it is worth re-testing when final 2025 data are published.
 
 This does not show that there was no tariff evasion. Clark and Wong (Federal Reserve FEDS Notes, June 21, 2021) decompose the narrowing of the aggregate gap between U.S.-reported and China-reported trade from $95.4 billion in 2017 to $7.5 billion in 2020. They attribute $55.3 billion to U.S. tariff evasion, $12.4 billion to Chinese misreporting connected to export VAT rebates, and $20.2 billion to other factors. Their estimate is aggregate and rests on its own identifying assumptions. Mine is narrower. At the chapter level, the observed shift does not scale with the duty increase, so the shift in a given lane cannot by itself be read as tariff avoidance. With 74 chapters, the data cannot rule out a modest effect; the 95 percent interval on the main slope corresponds to about ±0.2 log points across a 20-point range of duty increases.
@@ -85,7 +90,6 @@ The notice asks how CBP should reconcile differences between export and import v
 - **Ask, then decide.** A flagged difference should prompt a request for explanation. The difference by itself does not show a violation; comment 0089 makes the same procedural point.
 - **Pair the gap signal with something independent of it.** That can be the random baseline in Section 2 or the document-level checks the notice proposes. Without one, CBP cannot estimate how many flags are false.
 
----
 
 ## 2. Random document requests (Q3, Q20)
 
@@ -130,7 +134,6 @@ A published random rule is only as good as its implementation. In a study of Mad
 
 Several commenters support a random baseline, a "statistically valid" sample, or stratification (comments 0048, 0089, 0095, 0097, 0099, 0117, and 0142). Others oppose randomized requests (0101, 0137, 0149), and 0153 prefers risk-based selection. Comment 0048 states that it lacks the expertise to recommend a sample size, and 0089 asks CBP to "publish the method and sample size." This section is meant to supply those numbers. For Q20, the same design applies within any category designated as a grave national-security risk. If CBP requires documents for every entry in such a category, a random floor is unnecessary there, but it still needs one to judge whether the designation itself is working.
 
----
 
 ## 3. Artificial intelligence in targeting (Q48)
 
@@ -140,7 +143,6 @@ A targeting model trained on enforcement outcomes learns from the entries CBP ch
 
 Comments 0100, 0056, and 0118 make the related point that AI output is only as reliable as its data and should lead to human review rather than a determination. None raises selective labels. This section argues from the simulation and the IRS study; it is not a test on CBP's data.
 
----
 
 ## 4. Legal and administrative design of a document requirement (Q2, Q5, Q8, Q9, Q12, Q13)
 
@@ -166,7 +168,6 @@ CBP's own guidance already describes what reasonable care means for documents pr
 
 Any retention period CBP sets under 19 U.S.C. 1508 may not exceed five years from the date of entry (19 U.S.C. 1508(c)(1)), as comments 0089 and 0117 also note.
 
----
 
 ## 5. National-security designations (Q20–21)
 
@@ -174,7 +175,6 @@ Any retention period CBP sets under 19 U.S.C. 1508 may not exceed five years fro
 
 Article 24.7 of the Trade Facilitation Agreement makes the GATT security exception available. WTO panels have held that GATT Article XXI(b) is not wholly self-judging, in *Russia – Measures Concerning Traffic in Transit* (WT/DS512/R, adopted April 26, 2019, paragraphs 7.101–7.103) and *United States – Certain Measures on Steel and Aluminium Products* (WT/DS544/R, circulated December 9, 2022; the United States notified an appeal on January 26, 2023). The United States contests that view. I take no position on the exception's scope, but a designation backed by a documented, testable method would be easier to defend under either reading.
 
----
 
 ## 6. Identifying manufacturers and other parties (Q24–28, Q32, Q37–44)
 
@@ -214,13 +214,11 @@ The test notice (90 FR 38479) requires identity management companies to give CBP
 
 Under 19 U.S.C. 1431(c)(1)(A), the names and addresses of the importer or consignee and of the shipper on a vessel or aircraft manifest are available for public disclosure unless the importer or consignee files a biennial certification claiming confidential treatment. The statute names the importer or consignee and the shipper, not the manufacturer. If CBP collects new manufacturer or sub-tier party fields, it should state which of them it treats as manifest information subject to public disclosure and how the certification applies to them.
 
----
 
 ## 7. CTPAT and covered logistics platforms (Q57–58, Q60–61)
 
 The notice describes CTPAT as a voluntary program under 6 U.S.C. 961 et seq. New tracing or security criteria in CTPAT therefore bind participants, and they cannot by themselves require tracing technology of importers who are not members (Q57–58). For Q60–61, the term "covered logistics platform" already has a statutory definition in 46 U.S.C. 50309(e)(1), added by section 825(b)(1) of Public Law 118-31. It covers LOGINK, other national transportation logistics information platforms provided or sponsored by the People's Republic of China or a controlled commercial entity, and similar systems provided by Chinese state-affiliated entities. CBP should adopt that definition or explain why it departs from it, as comment 0088 also recommends. I have no cost data for Q61.
 
----
 
 ## 8. Costs (Q62)
 
@@ -228,13 +226,19 @@ The notice describes CTPAT as a voluntary program under 6 U.S.C. 961 et seq. New
 
 The 2008 Importer Security Filing rule is the closest public precedent (73 FR 71730). Its regulatory assessment estimated annualized costs of $890 million to $6.6 billion at a 3 percent discount rate and an average paperwork burden of 52.3 hours per respondent per year. After small-business comments it added a $25,000 one-time cost. Its Table 9 shows how unevenly the burden fell. Under the lower-bound estimate, the filing cost was 0.02 percent of the average shipment's value for daily filers and 4.73 percent for importers filing from twice a year to less than monthly. The accompanying text describes this as "less than 4.7 percent." A similar table for export-document requirements would show who bears the cost. Comments in this docket offer single-firm figures, such as $120 per entry for retrieval and translation (0129) and a $250 broker fee per entry (0055), but none is tiered by filing frequency. On the benefit side, Sections 1 and 2 show why a targeting signal's false-positive rate can be high and how a random baseline can measure it.
 
----
 
 ## Questions not addressed
 
 I do not answer Q4, Q6–7, Q14–19, Q22–23, Q29–31, Q33–36, Q45–47, Q49–56, Q59, or Q63–64. I have no original evidence on them and would rather leave them to commenters who do.
 
----
+
+<div class="signature" markdown="1">
+Respectfully submitted,
+
+Alejandro Grenier  
+Independent researcher  
+December 6, 2026
+</div>
 
 ## Appendix A. Methods and reproducibility
 

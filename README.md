@@ -9,6 +9,7 @@ Author: Alejandro Grenier, independent researcher. The views here are the author
 | Path | Contents |
 |---|---|
 | `comment/comment.md`, `comment/Grenier_USCBP-2026-1058_comment.pdf` | The comment text and the PDF filed with it (built with `scripts/build_pdf.py`). |
+| `figures/` | Figures 1 and 2 (SVG and 300-dpi PNG), made by `scripts/make_figures.py` from `analysis/G3_*.csv` and `analysis/H1_*.csv`. |
 | `scripts/` | Every script used. Run from the repository root. |
 | `analysis/` | Output tables (CSV) and the comment-coverage matrix (`J_comment_coverage_matrix.md`). |
 | `research/verification_log.md` | Every factual claim in the comment, tagged verified `[V]`, secondary `[S]`, or unverified `[U]`, with the source. |
@@ -38,6 +39,8 @@ python scripts/robustness_extra.py         # K1-K2: out-of-sample persistence, d
 python scripts/simulate_sampling.py        # F: sampling-design simulation (self-contained, seeded)
 python scripts/simulate_sensitivity.py     # K3: simulation across prevalence and risk-score quality
 python scripts/pull_gleif_counts.py        # LEI counts (counts drift daily; archived pull is in data/gleif/)
+python scripts/make_figures.py             # Figures 1-2
+cd comment; python ../scripts/build_pdf.py comment.md Grenier_USCBP-2026-1058_comment.pdf   # PDF (needs Microsoft Edge)
 ```
 
 Comment-coverage matrix: run `scripts/download_attachments.ps1` and `scripts/extract_text.py`, then `scripts/question_coverage.py`, `scripts/topic_overlap.py`, and `scripts/coverage_matrix.py`. `scripts/snip.py` prints matching passages for one comment.
