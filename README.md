@@ -8,7 +8,7 @@ Author: Alejandro Grenier, independent researcher. The views here are the author
 
 | Path | Contents |
 |---|---|
-| `comment/comment.md` | The comment text. |
+| `comment/comment.md`, `comment/Grenier_USCBP-2026-1058_comment.pdf` | The comment text and the PDF filed with it (built with `scripts/build_pdf.py`). |
 | `scripts/` | Every script used. Run from the repository root. |
 | `analysis/` | Output tables (CSV) and the comment-coverage matrix (`J_comment_coverage_matrix.md`). |
 | `research/verification_log.md` | Every factual claim in the comment, tagged verified `[V]`, secondary `[S]`, or unverified `[U]`, with the source. |

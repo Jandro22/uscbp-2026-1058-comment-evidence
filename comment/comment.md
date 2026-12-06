@@ -1,7 +1,7 @@
 # Comment on Heightened Import Disclosures for Supply Chain Visibility
 
-**Docket:** USCBP-2026-1058 · RIN 1685-AA47 · Advance notice of proposed rulemaking, 91 FR 56408 (September 2, 2026); comment period extended to January 15, 2027, 91 FR 76652
-**Submitted by:** Alejandro Grenier, independent researcher
+**Docket:** USCBP-2026-1058 · RIN 1685-AA47 · Advance notice of proposed rulemaking, 91 FR 56408 (September 2, 2026); comment period extended to January 15, 2027, 91 FR 76652  
+**Submitted by:** Alejandro Grenier, independent researcher  
 **Date:** December 6, 2026
 
 *The views in this comment are my own and do not represent any employer, university, or government organization.*
@@ -216,7 +216,7 @@ Under 19 U.S.C. 1431(c)(1)(A), the names and addresses of the importer or consig
 
 ---
 
-## 7. CTPAT and covered logistics platforms (Q57–61)
+## 7. CTPAT and covered logistics platforms (Q57–58, Q60–61)
 
 The notice describes CTPAT as a voluntary program under 6 U.S.C. 961 et seq. New tracing or security criteria in CTPAT therefore bind participants, and they cannot by themselves require tracing technology of importers who are not members (Q57–58). For Q60–61, the term "covered logistics platform" already has a statutory definition in 46 U.S.C. 50309(e)(1), added by section 825(b)(1) of Public Law 118-31. It covers LOGINK, other national transportation logistics information platforms provided or sponsored by the People's Republic of China or a controlled commercial entity, and similar systems provided by Chinese state-affiliated entities. CBP should adopt that definition or explain why it departs from it, as comment 0088 also recommends. I have no cost data for Q61.
 
@@ -232,7 +232,7 @@ The 2008 Importer Security Filing rule is the closest public precedent (73 FR 71
 
 ## Questions not addressed
 
-I do not answer Q4, Q6–7, Q14–19, Q22–23, Q29–31, Q33–36, Q45, Q46–47, Q49–56, Q59, or Q63–64. I have no original evidence on them and would rather leave them to commenters who do.
+I do not answer Q4, Q6–7, Q14–19, Q22–23, Q29–31, Q33–36, Q45–47, Q49–56, Q59, or Q63–64. I have no original evidence on them and would rather leave them to commenters who do.
 
 ---
 
@@ -267,7 +267,7 @@ All scripts, cached Census and GLEIF data, output tables, and the verification l
 | Q32 | 6.4 |
 | Q37–44 | 6.2–6.3 |
 | Q48 | 3 |
-| Q57–61 | 7 |
+| Q57–58, Q60–61 | 7 |
 | Q62 | 8 |
 
 ## Appendix C. Principal sources
@@ -281,7 +281,7 @@ All scripts, cached Census and GLEIF data, output tables, and the verification l
 - U.S. Customs and Border Protection, *Reasonable Care*, Informed Compliance Publication (September 2017); Customs Mutual Assistance Agreements list (cbp.gov, last modified November 9, 2026).
 - United Nations, *International Merchandise Trade Statistics: Concepts and Definitions 2010*, Series M No. 52, Rev. 3.
 - H. Clark and A. Wong, "Did the U.S. Bilateral Goods Deficit with China Increase or Decrease during the US-China Trade Conflict?" FEDS Notes, Board of Governors of the Federal Reserve System (June 21, 2021).
-- F. Kamal and R. Monarch, International Finance Discussion Paper 1142r, Board of Governors of the Federal Reserve System.
-- P. Henderson et al., audit selection under selective labels, arXiv 2204.11910 (AAAI 2023).
+- F. Kamal and R. Monarch, "Identifying Foreign Suppliers in U.S. Import Data," International Finance Discussion Papers 1142r, Board of Governors of the Federal Reserve System (October 2017), https://doi.org/10.17016/IFDP.2017.1142r.
+- P. Henderson, B. Chugg, B. Anderson, K. Altenburger, A. Turk, J. Guyton, J. Goldin, and D. E. Ho, "Integrating Reward Maximization and Population Estimation: Sequential Decision-Making for Internal Revenue Service Audit Selection," Thirty-Seventh AAAI Conference on Artificial Intelligence (AAAI-23); arXiv:2204.11910.
 - C. Chalendard, A. Fernandes, G. Raballand, and B. Rijkers, "Corruption in Customs," *Quarterly Journal of Economics* 138(1), 2023; CESifo Working Paper 9489 (2021).
 - Data: UN Comtrade; U.S. Census Bureau international trade API; Global LEI Index (GLEIF).
