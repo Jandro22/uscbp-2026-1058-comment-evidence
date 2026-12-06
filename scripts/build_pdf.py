@@ -17,7 +17,7 @@ for h in soup.find_all("h2"):
 
 # Recommendation paragraphs get a callout.
 for p in soup.find_all("p"):
-    if p.strong and p.contents and p.contents[0] == p.strong and p.strong.get_text().startswith("Recommendations"):
+    if p.strong and p.contents and p.contents[0] == p.strong and p.strong.get_text().startswith("Recommendation"):
         p["class"] = p.get("class", []) + ["rec"]
 
 # Bare URLs -> links (outside code/links).
@@ -38,6 +38,7 @@ for t in list(soup.find_all(string=url)):
 num = re.compile(r"^[\s+\-−±$~≈]*[\d.,]+\s*(%|percent|pp)?$")
 for tbl in soup.find_all("table"):
     rows = [r.find_all(["td", "th"]) for r in tbl.find_all("tr")]
+    if len(rows[0]) == 2: tbl["class"] = tbl.get("class", []) + ["narrow"]
     body = [r for r in rows[1:] if r]
     for j in range(len(rows[0])):
         cells = [r[j].get_text().strip() for r in body if j < len(r)]
@@ -50,7 +51,7 @@ css = """
   @top-left { content: "Comment on USCBP-2026-1058"; font: 8.5pt Georgia, serif; color: #666; }
   @top-right { content: "Alejandro Grenier"; font: 8.5pt Georgia, serif; color: #666; }
   @bottom-center { content: "Page " counter(page) " of " counter(pages); font: 8.5pt Georgia, serif; color: #666; } }
-@page :first { @top-left { content: none; } @top-right { content: none; } }
+@page :first { @top-left { content: none; } @top-right { content: none; } @bottom-center { content: none; } }
 body { font-family: Georgia, 'Times New Roman', serif; font-size: 10.5pt; line-height: 1.42; color: #1a1a1a; }
 .eyebrow { font-size: 8.5pt; letter-spacing: 0.12em; text-transform: uppercase; color: #555; margin-bottom: 10pt; }
 h1 { font-size: 18pt; font-weight: normal; margin: 0 0 10pt; line-height: 1.2; color: #111; }
@@ -68,6 +69,8 @@ thead th { border-top: 1.2pt solid #222; border-bottom: 0.6pt solid #222; paddin
 tbody td { border: none; padding: 3.5pt 6pt; vertical-align: top; }
 tbody tr:last-child td { border-bottom: 1.2pt solid #222; }
 th.num, td.num { text-align: right; }
+table.narrow { width: 55%; }
+table.narrow tbody tr:nth-child(even) { background: #f6f8fa; }
 figure { margin: 10pt 0 12pt; break-inside: avoid; }
 figure img { width: 86%; margin: 0 auto; display: block; }
 figcaption { font-size: 8.8pt; color: #444; line-height: 1.35; margin-top: 4pt; }
