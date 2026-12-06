@@ -8,7 +8,7 @@ Author: Alejandro Grenier, independent researcher. The views here are the author
 
 | Path | Contents |
 |---|---|
-| `comment/` | The comment text (draft until filed). |
+| `comment/comment.md` | The comment text. |
 | `scripts/` | Every script used. Run from the repository root. |
 | `analysis/` | Output tables (CSV) and the comment-coverage matrix (`J_comment_coverage_matrix.md`). |
 | `research/verification_log.md` | Every factual claim in the comment, tagged verified `[V]`, secondary `[S]`, or unverified `[U]`, with the source. |
@@ -34,7 +34,9 @@ python scripts/robustness_signal.py        # G4: 24-specification robustness gri
 set CENSUS_API_KEY=your_key                # PowerShell: $env:CENSUS_API_KEY="your_key"
 python scripts/pull_census_duties.py       # effective duty rates by chapter
 python scripts/analyze_tariff_dose.py      # H1-H3: dose-response
+python scripts/robustness_extra.py         # K1-K2: out-of-sample persistence, dose-response variants
 python scripts/simulate_sampling.py        # F: sampling-design simulation (self-contained, seeded)
+python scripts/simulate_sensitivity.py     # K3: simulation across prevalence and risk-score quality
 python scripts/pull_gleif_counts.py        # LEI counts (counts drift daily; archived pull is in data/gleif/)
 ```
 
@@ -44,10 +46,10 @@ Comment-coverage matrix: run `scripts/download_attachments.ps1` and `scripts/ext
 
 | Finding | Result | Files |
 |---|---|---|
-| 1. The export-versus-import value gap is mostly structural | 58-97% of pre-2018 chapter-gap variance is a persistent partner-chapter effect (median about 88%; 13 partners) | `analyze_signal.py`, `analysis/G1_*.csv` |
+| 1. The export-versus-import value gap is mostly structural | 58-97% of pre-2018 chapter-gap variance is a persistent partner-chapter effect (median about 88%; 13 partners); 2015-17 gap predicts 2019-24 gap, r = 0.79 | `analyze_signal.py`, `robustness_extra.py`, `analysis/G1_*.csv`, `K1_*.csv` |
 | 2. A change-from-own-baseline rule is more selective than a level rule | At 25%: change rule flags China post-2018 chapters 5.6 times as often as comparison partners; level rule 3.3 times; range 3.8-9.2 over 24 specifications | `analysis/G2_*.csv`, `G4_*.csv` |
-| 3. China's gap shift does not scale with chapter duty increases | Slope 0.000 (SE 0.005) per percentage point, 74 chapters | `analyze_tariff_dose.py`, `analysis/H*.csv` |
-| 4. Risk-ranked-only document requests bias the violation rate | Risk-ranked: +452% relative bias; random floor with inverse-probability weights: +0.7% | `simulate_sampling.py`, `analysis/F_*.csv` (synthetic) |
+| 3. China's gap shift does not scale with chapter duty increases | Slope 0.000 (SE 0.005) per percentage point, 74 chapters; weighted, duty-level, and 2025-only variants also not significant | `analyze_tariff_dose.py`, `robustness_extra.py`, `analysis/H*.csv`, `K2_*.csv` |
+| 4. Risk-ranked-only document requests bias the violation rate | Risk-ranked: +452% relative bias; random floor with inverse-probability weights: +0.7%; across 9 parameter settings, risk-ranked +160% to +840%, floor within +/-2.4% | `simulate_sampling.py`, `simulate_sensitivity.py`, `analysis/F_*.csv`, `K3_*.csv` (synthetic) |
 | 5. Identifier coverage is uneven | Active/lapsed LEIs by country; MID collisions and fragmentation from a published study | `data/gleif/`, verification log rows 8, 22, 41 |
 
 ## Definitions
