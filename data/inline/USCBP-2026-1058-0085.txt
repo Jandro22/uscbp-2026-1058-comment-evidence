@@ -1,0 +1,32 @@
+Comment
+
+We support U.S. Customs and Border Protection’s objective of preventing illegal transshipment, customs fraud, forced-labor violations, undervaluation, and circumvention. However, we oppose imposing broad, mandatory supply-chain disclosure, foreign export-documentation, and technology requirements on all U.S. importers.
+The proposed approach risks placing significant new obligations on compliant importers without demonstrating that the additional data will provide enforcement benefits proportionate to the cost, complexity, and disruption created.
+Foreign Export Documentation
+Importers do not necessarily control, possess, or have a legal right to obtain documents filed by foreign exporters with foreign governments. Foreign exporters may be independent entities, and their documentation may contain confidential information or be subject to foreign legal restrictions.
+Foreign export declarations are also prepared under different legal, valuation, classification, and reporting requirements than U.S. entries. Differences between foreign export documents and U.S. entry data therefore should not automatically be viewed as evidence of noncompliance.
+Requiring foreign export documentation for every entry would create substantial administrative burdens for importers, suppliers, customs brokers, and CBP. Instead, CBP should request such documentation on a targeted, risk-based basis. Importers should be held to a reasonable-care standard for obtaining information that is reasonably available to them, rather than being responsible for documents or data controlled by unrelated foreign parties.
+Supply-Chain Party Identification
+We also oppose requiring importers to identify and validate every party involved in the manufacture, production, movement, sale, and export of merchandise.
+Modern supply chains may involve manufacturers, component suppliers, distributors, consolidators, freight forwarders, carriers, trading companies, and other entities. Importers may have no direct relationship with many of these parties. Requiring importers to certify information they cannot independently verify creates significant compliance and penalty risk without necessarily improving data quality.
+CBP should limit mandatory reporting to information demonstrably necessary for admissibility and enforcement and provide appropriate safe harbors for information supplied by independent third parties.
+Global Business Identifiers and Technology
+Replacing or supplementing the MID may improve entity identification, but CBP should not mandate multiple identifiers until their global availability, accuracy, interoperability, governance, and cost have been established.
+Likewise, CBP should not mandate specific AI, digital traceability, blockchain, credential, or commercial supply-chain technologies. Supplier capabilities vary significantly by industry and country. Mandatory technology could impose substantial systems costs and create cybersecurity, confidentiality, interoperability, and vendor-dependency risks.
+Voluntary pilots should precede mandatory implementation and demonstrate measurable enforcement benefits.
+Entry Timing
+CBP should not require substantially earlier entry filing unless the required information is reliably available at that point in the transaction. Importers and brokers should not have to choose between delaying legitimate cargo and submitting incomplete or potentially inaccurate information simply to satisfy an earlier deadline.
+CTPAT
+CTPAT should remain a voluntary public-private partnership providing meaningful benefits to companies investing in enhanced supply-chain security. If CBP requires materially greater technology, data sharing, or visibility from CTPAT participants, those obligations should be accompanied by measurable benefits such as fewer examinations, expedited processing, or reduced documentation requirements.
+Recommended Approach
+CBP should adopt a targeted, risk-based approach rather than universal requirements. Enhanced requirements should focus on commodities, origins, transactions, or supply chains presenting demonstrated enforcement risk.
+CBP should:
+
+1. conduct voluntary pilots before imposing new requirements;
+2. use existing ACE data wherever possible;
+3. require foreign documentation only when reasonably obtainable;
+4. apply reasonable-care standards and safe harbors to third-party information;
+5. protect confidential business information;
+6. provide sufficient implementation and system-testing periods; and
+7. demonstrate that the enforcement benefit of each new data element outweighs its implementation and recurring compliance costs.
+Effective customs enforcement and efficient legitimate trade are complementary objectives. CBP should focus additional requirements where demonstrated risk justifies the burden, rather than substantially increasing the cost and compliance obligations of all legitimate importers in an effort to identify a comparatively limited population of bad actors.

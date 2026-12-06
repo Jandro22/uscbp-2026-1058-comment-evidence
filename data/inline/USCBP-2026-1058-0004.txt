@@ -1,0 +1,46 @@
+Comment
+Public Comment Submission
+Comment Title: Ensuring Customs Enforcement Through Local Accountability: Establishing a U.S.-Domiciled Responsible Entity Framework
+Docket ID: USCBP-2026-1058 (Heightened Import Disclosures for Supply Chain Visibility)
+RIN: 1685-AA47
+
+*** PLEASE NOTE: The complete public comment is attached as a PDF file to this submission. ***
+
+I. Executive Summary & Core Enforcement Principle
+As an American e-commerce business owner, I welcome U.S. Customs and Border Protection’s (CBP) proactive efforts to enhance supply chain visibility under Executive Order 14411 ("Strengthening Customs Enforcement"). The Executive Order explicitly underscores the necessity of ensuring that Importers of Record (IORs) are "correctly identified and accountable for duties owed" while closing systemic enforcement loopholes.
+
+While enhanced disclosures and data collection are vital, enhanced visibility alone has limited value if CBP can identify a non-compliant foreign entity but has no practical means to hold that party financially accountable within the United States. Knowing who committed customs fraud is not enough; CBP must also have a responsible, reachable party within U.S. jurisdiction against whom duties, penalties, and customs obligations can practically be enforced.
+
+To bridge this gap between visibility and enforceability, CBP should establish a U.S.-domiciled "Responsible Entity" requirement for non-resident importers, drawing upon the operational principles of the European Union’s Market Surveillance Regulation (EU 2019/1020) and General Product Safety Regulation (GPSR EU 2023/988).
+
+II. Response to Questions 25, 30, 33, 41, and 62–64: Party Identification and Local Accountability
+
+1. The Need for a U.S.-Domiciled Responsible Entity (Questions 25, 30, 41)
+Currently, financial collection and enforcement can be substantially more difficult where a foreign-based IOR has no meaningful U.S. presence, domestic bank accounts, or tangible assets against which administrative penalties, duties, or summonses can readily be enforced. This creates a severe structural asymmetry: domestic U.S. businesses operate under full legal liability and asset risk under 19 U.S.C. § 1592, whereas enforcement against non-resident bad actors without meaningful U.S. assets or presence may present substantially greater practical collection challenges.
+
+Rather than relying solely on entity-level identifiers (such as GBIs or MIDs), CBP should require any non-U.S. Importer of Record to designate a U.S.-domiciled Responsible Entity as a condition of entry.
+
+This framework should require the U.S. Responsible Entity to:
+• Be legally domiciled in the U.S. and authorized to accept service of process on behalf of the foreign IOR.
+• Maintain all required customs records (19 CFR Part 163) locally for CBP inspection.
+• Be jointly responsible for the accuracy of entry summary documentation and declarations.
+• Provide risk-based financial security (such as an enhanced continuous bond backed by a U.S. surety) to cover potential duties, taxes, and statutory penalties.
+
+2. Marketplace Verification and Shared Responsibility (Question 33)
+In Question 33, CBP inquires whether facilitators like online marketplaces should be declared. Where a marketplace facilitates a sale by a foreign seller directly to a U.S. buyer, CBP should require explicit identification of that marketplace at entry. CBP should consider requiring platforms either to verify that foreign sellers maintain a qualified U.S. Responsible Entity or assume secondary financial responsibility for uncollected customs liabilities generated through transactions facilitated on their platforms.
+
+3. Impact on Domestic E-Commerce Businesses & Cost-Benefit Analysis (Questions 62–64)
+Legitimate American businesses that fully comply with U.S. tariff schedules face a substantial competitive disadvantage against overseas entities that evade applicable customs duties through undervaluation or misclassification. Implementing a U.S. Responsible Entity requirement would help level the playing field while concentrating new accountability requirements on non-resident IORs rather than established domestic importers.
+
+III. Response to Questions 1, 10, 11, 12, and 13: Foreign Export Documentation
+CBP’s proposal to mandate foreign export documentation provides an important tool for detecting potential trade fraud, including dual-invoicing and valuation discrepancies. Requiring the IOR or its U.S. Responsible Entity to furnish exact export documentation submitted to foreign customs gives CBP an immediate baseline for auditing entry summaries.
+
+IV. Conclusion
+Enhanced supply chain visibility is necessary, but visibility without enforceability leaves the U.S. economy vulnerable to systemic trade fraud. Please see the attached PDF for the full submission.
+
+Respectfully submitted,
+An American E-Commerce Business Owner
+Attachments1
+
+Attachment1_USCBP_2026_1058_Public_Comment
+ Download

@@ -1,0 +1,2 @@
+Comment
+hello, In the case of triangular trade, the amount on the export invoice is typically lower than that on the import invoice; would this situation be flagged as anomalous?

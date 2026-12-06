@@ -1,0 +1,41 @@
+Comment
+Crag Co LLC comments on CBP's Advance Notice of Proposed Rulemaking, "Heightened Import Disclosures for Supply Chain Visibility," Docket No. USCBP-2026-1058.
+
+Crag Co supports improving the accuracy, accountability, and security of import supply-chain information. Enforcement requires knowing who supplied information, their role and authority, the record's source, and what it establishes.
+
+Crag Co is a Michigan small technology enterprise researching governed digital systems, provenance, cybersecurity, and verifiable records. This comment reflects a systems and small-business perspective. Crag Co is not an importer, broker, carrier, exporter, manufacturer, or CTPAT participant; it offers no measured compliance-cost data and does not claim CRAG SYSTEMS is an implemented or validated compliance product.
+
+Crag Co recommends:
+
+Risk-based disclosure. Use record retention with production upon request for records not demonstrably needed with every entry. Reserve routine transmission for information necessary for timely enforcement or admissibility decisions. Explain the need for early submission and minimize required data.
+
+Responsibility based on control. Define reasonable steps when records are held by foreign suppliers, governments, carriers, brokers, or third-party platforms. Importers should request and preserve available records, identify sources, review inconsistencies, and document reasonable efforts, but need not guarantee access beyond their practical or legal control. Provide procedures for unavailable, delayed, or corrected records.
+
+Verification and discrepancies. Distinguish identity, role, authority, integrity, authenticity, accuracy, and evidentiary sufficiency. A hash can show a file has not changed; it cannot prove the file is the exact document filed with foreign customs or that its contents are true. A digital signature does not alone establish the signer's authority or factual accuracy. Prefer authenticated government confirmation where available, while accepting alternatives such as verified portal records, filing receipts, and documented custody. Treat differences between foreign and U.S. records as reasons for proportionate reconciliation, not automatic proof of fraud. Preserve explanations, evidence, and resolutions.
+
+Roles, identifiers, and interoperability. Distinguish manufacturers, producers, sellers, exporters, shippers, carriers, and intermediaries. An entity identifier is a reference key; it does not prove an activity, identify a facility, or establish authority for a shipment-specific representation. Evaluate identifiers for coverage, uniqueness, persistence, facility resolution, availability, and cost. Permit alternatives for small suppliers. Publish open specifications compatible with ACE; avoid mandating a vendor or proprietary platform without evidence of necessity.
+
+Cybersecurity and AI. Set proportionate requirements for authentication, access control, data protection, integrity, auditability, incident response, and third-party risk. Do not require access to an entire private logistics platform when limited, authenticated disclosure will suffice. Treat AI outputs as risk indicators, not evidence by themselves. Preserve underlying records and the basis for escalation; a model score should not alone establish a violation or support adverse action without review.
+
+National-security designations. If CBP proposes designated import categories, define legal authority, criteria, scope, covered goods, effective dates, transition periods, review, and documentation triggers. Distinguish a category designation from a finding about an individual shipment or business. Provide a non-sensitive explanation so businesses can determine whether requirements apply. Apply minimum requirements consistently to covered shipments; use random selection for supplemental audits, not to obscure coverage. Designation of countries or products should rest with government authorities and relevant evidence.
+
+Small-business analysis and phased implementation. Assess one-time and recurring costs, including personnel, supplier onboarding, foreign-record retrieval, translation, software, cybersecurity, training, retention, and shipment delays. Evaluate firms of different sizes; do not invent cost estimates. Conduct voluntary pilots with small entities and supply-chain participants; publish results, guidance, alternatives, and realistic transition periods before implementation.
+
+A dependable framework must distinguish identifiers from authenticated identities, records from verified documents, integrity from accuracy, and risk indicators from accountable determinations. CBP can improve enforcement information while reducing avoidable burdens through risk-informed, evidence-centered, interoperable, technology-neutral requirements.
+
+Respectfully submitted,
+
+Bret Carpenter
+
+Managing Partner & Founder
+
+Crag Co LLC
+
+Michigan
+Attachments2
+	
+Crag_Co_LLC_CBP_Regulatory_Comment_v0.3
+ Download
+	
+Crag_Co_LLC_SBA_Roundtable_Discussion_Brief_2026
+ Download

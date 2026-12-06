@@ -1,0 +1,22 @@
+Comment
+ECOWISE LOGISTICS LLC COMMENT FOR DOCKET USCBP-2026-1058 - Q11 and Q62
+I am Adeola Justina Jayeola, the founder of EcoWise Logistics LLC, a small business in Mount Pleasant, MI. My business designs frameworks to connect sales systems and warehouse systems for small distributors to improve inventory coordination and reconciliation accuracy.
+I am commenting on Q11 (internal controls for discrepancies) and Q62 (costs for small businesses).
+The problem I see:
+CBP assumes when foreign export papers and US import papers show different values, it is fraud. In my work, the real cause is often system mismatch. A small distributor buys through a trading company. The foreign export declaration shows trading company value. The US entry shows factory value. These are legally different but look like dual-invoicing. The small business has no process to explain it.
+Why this matters - verifiable data:
+IHL Group tracks this for 8 years: Global inventory distortion cost $1.77 trillion in 2025, and $1.7 trillion in 2024. Out-of-stocks are 68.2% of that cost. Auburn University RFID Lab and industry data: Without good controls, inventory accuracy is only about 63% accurate. With proper controls like RFID, it rises to 95% and out-of-stocks fall by 50%.Poor systems alone cause $239 billion and inefficient processes cause $173 billion of distortion.
+This shows lack of reconciliation controls is a national problem, not just fraud.
+Impact on small businesses - Q62:
+If you require every importer to collect the exact foreign export declaration, small businesses will be hurt. We do not have direct contact with foreign filer. It takes weeks to get it. Paying for D-U-N-S, LEI, or GLN plus $15-40 per shipment to retrieve documents is $3,500-$8,000 per year. This will push SMEs out of direct importing.
+My solution for Q11:
+Instead of only requiring more papers, allow a simple internal control:
+Three-way match sheet: Foreign export invoice -> Trading company invoice -> US entry, with written reason for difference. Allow upload of CSV from existing accounting system to ACE, not expensive new technology. For importers under $5M per year, allow a written Standard Operating Procedure for reconciliation instead of mandatory Global Business Identifier. This helps CBP catch real fraud and protects legitimate small distributors.
+
+Attachments2
+	
+EcoWise_LLC_References_USCBP-2026-1058
+ Download 
+	
+Full Comment
+ Download

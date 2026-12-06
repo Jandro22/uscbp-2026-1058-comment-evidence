@@ -1,0 +1,6 @@
+Comment
+This comment addresses Questions 62, 50, 47, 51, 52 and 64. It argues that the continuity benefit of enhanced import disclosure depends on substitution lead time, which for medical devices is governed by qualification and premarket requirements rather than commercial choice, so visibility and resilience should not be treated as equivalent in the benefit analysis. It proposes a mitigation: an automated cross-reference in ACE between the FDA product code already carried in the FDA PGA Message Set and FDA’s 506J Device List and Medical Device Shortages List, giving priority handling to 506J-listed devices and post-entry verification for shortage-listed devices where consistent with admissibility requirements. Full comment attached
+Attachments1
+	
+CBP_Comment_USCBP-2026-1058_Louis
+ Download

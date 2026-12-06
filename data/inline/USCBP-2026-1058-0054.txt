@@ -1,0 +1,18 @@
+Comment
+Re: Docket USCBP-2026-1058; Advance Notice of Proposed Rulemaking, Heightened Import Disclosures for Supply Chain Visibility; RIN 1685-AA47; FR Doc. 2026-17926; 91 FR 56408 (September 2, 2026)
+
+I write in my individual capacity on the advance notice of proposed rulemaking, Heightened Import Disclosures for Supply Chain Visibility, docket USCBP-2026-1058, 91 FR 56408 (September 2, 2026). I am a security engineer and epidemiologist. I was a Senior Member of Technical Staff at Sandia National Laboratories, where I did classified national security modeling that included food system contamination modeling; I build and test agentic AI systems that read untrusted content; and I was co-founder and chief executive of MTRX Inc., a hardware and software company, which is the perspective I bring to the cost questions. I answer Questions 12, 21 to 23, 32, 36, 46 to 49, 51, 53 to 55, 60, 61, and 62 by number, and I do not address the others.
+
+Summary of recommendations: 1. Question 12: adopt a provenance standard, a cryptographic hash and signature over the foreign export document at the time of submission, rather than a notarization or attestation regime. 2. Questions 21 to 23: state each high-risk designation as a consequence judgment with the likelihood evidence named; rank medical products and critical goods as the highest-consequence categories; cross-reference existing government lists and publish the error rate of list matching. 3. Questions 32 and 36: treat party identification aggregated in ACE as a map of the U.S. industrial base; collect the minimum, state retention, name every sharing destination, and require that no single component reads foreign-supplied documents, holds this data, and can transmit outbound. 4. Questions 46 to 55: treat any AI tool used for classification or origin determination as reading adversarial input; require human acceptance of determinations that carry a penalty or a denial of entry, logged provenance of every input, and no entry-altering credential in the component that reads; sign movement credentials with post-quantum-ready algorithms; publish a threat model for any interoperability protocol. 5. Questions 60 and 61: add cybersecurity and data integrity requirements to the CTPAT minimum security criteria; restrict foreign-controlled platforms identified as national security risks by a national security determination with a stated basis and a transition period. 6. Question 62: state the consequence of delay for medical supply chains, provide a mitigation path, and publish the program's vital signs annually.
+
+The full comment is attached as a PDF.
+
+Disclosure: I have no financial interest in any vendor or contract involving this program, and I was not compensated for this comment.
+
+Andrew G. Huff, Ph.D., M.S.
+Risk Factor Research, LLC, Michigan, USA
+contact@andrewhuff.com
+Attachments1
+	
+Huff_Comment_116_CBP_heightened_import_disclosures_ANPRM_22OCT2026
+ Download

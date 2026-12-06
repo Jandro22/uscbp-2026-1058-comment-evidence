@@ -1,0 +1,22 @@
+Comment
+CBP Should Conduct Physical Inspections of Large DDP Warehouses
+CBP should look beyond individual Importers of Record and conduct unannounced, targeted inspections of large U.S. warehouses that handle substantial volumes of DDP cargo from overseas.
+There are large DDP warehouses in the United States filled with enormous quantities of imported merchandise. Based on what we observe in the industry, there is serious reason to question whether a substantial portion of this merchandise entered the United States through properly declared and accurately valued customs entries. The risks include undeclared merchandise, omitted products, false or incomplete descriptions, substantial undervaluation, questionable IORs, and other forms of customs noncompliance.
+CBP does not need to rely solely on paperwork submitted by brokers, freight forwarders, or importers to determine whether this problem exists.
+Visit several large DDP warehouses. Randomly select merchandise physically sitting on the warehouse floor and require the responsible parties to identify the corresponding CBP entry, Importer of Record, commercial invoice, declared value, quantity, and duty-payment record.
+The question is very simple:
+For the merchandise physically present in the warehouse, can the warehouse or responsible party trace it back to a legitimate customs entry showing that the merchandise was properly declared and duties were properly assessed?
+If hundreds or thousands of cartons of imported merchandise are sitting in a U.S. warehouse and the responsible parties cannot identify the corresponding customs entries, IORs, declared values, and import documentation, CBP should ask how those goods entered the United States in the first place.
+This type of physical inventory-to-entry verification could reveal problems that will never be discovered by reviewing individual IOR registrations one at a time.
+Rather than only following the importer, CBP should follow the merchandise.
+A warehouse containing imported merchandise creates a physical trail. CBP can select the goods first and work backward:
+Merchandise → Warehouse → Shipment → Bill of Lading → Customs Entry → IOR → Declared Value → Duty Payment
+If that chain cannot be established, that itself should trigger further investigation.
+CBP should consider adopting a more aggressive warehouse-inspection and post-entry verification program, including approaches used by customs authorities in Europe and other jurisdictions, where appropriate.
+CBP may be able to understand the scale of the DDP compliance problem simply by conducting random inspections of several major DDP warehouses and asking one basic question: “Show us the customs entry for these goods.” If the goods are legally imported, producing the corresponding entry records should not be difficult. If those records cannot be produced, CBP has identified exactly where the investigation should begin.
+
+And foreign Export Declarations Are Difficult to Verify
+Requiring importers or customs brokers to provide foreign export declarations does not necessarily solve the problem.
+In practice, foreign governments may not provide their customs declaration data to CBP. Without government-to-government data sharing, CBP, importers, and customs brokers may have no reliable way to determine whether a foreign export declaration provided by a freight forwarder, supplier, or importer is genuine or has been altered.
+Collecting a document is not the same as verifying it.
+If CBP wants to use foreign export declarations for enforcement, the most reliable approach is direct government-to-government customs data exchange. Customs brokers should not be responsible for authenticating foreign government documents when they have no access to the foreign government's official database.

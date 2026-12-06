@@ -1,0 +1,37 @@
+Comment
+Re: Docket No. USCBP-2026-1058, U.S. Customs and Border Protection, Heightened Import Disclosures for Supply Chain Visibility (Advance Notice of Proposed Rulemaking), RIN 1685-AA47, 91 FR 56408 (Sept. 2, 2026)
+
+I am Alec Snelling, writing from California. I support this ANPRM at full strength and urge CBP to move to a proposed rule without half measures. Borders and boundaries are real, and they include the customs border. Every American dollar matters. Everyone downstream of a cheat pays: the honest manufacturer who is undercut, the worker whose plant closes, and the taxpayer who covers the lost duty. Everything should be documented and enforced to the maximum. The attached addendum gives definitions, data fields, and answers to all 64 questions.
+
+1. Foreign export documents with every entry.
+Under 19 U.S.C. 1484(a)(1)(A) and E.O. 14411 Sec. 3(b), require the foreign export declaration (declaration number, filing date, declared value, quantity, tariff code, origin) and the exporter's commercial invoice to be transmitted in ACE with every entry, with no value threshold (Q1, Q2, Q15). For ocean cargo, send the declaration number with the Importer Security Filing, 24 hours before lading (19 CFR 149.2(b)). Reconcile it against the entry summary (CBP Form 7501) within 10 working days (19 CFR 142.12(b)). Where the export country issues no declaration number, require a signed exporter statement in its place. A missing document makes the entry incomplete, with no release. A mismatch triggers a hold and is evidence toward culpability under 19 U.S.C. 1592(a)(1)(A) (Q12). The importer of record answers under reasonable care (19 U.S.C. 1484(a)(1)) and must produce records within 30 days, or sooner when admissibility is at issue (19 CFR 163.6(a)). Failure to obtain the declaration from a supplier should weigh heavily against reasonable care (Q7).
+
+2. Mandatory identifiers for every party.
+Today the Importer Security Filing lets a party give a name and address in place of an identifier (19 CFR 149.3(a)(5)). End that. For the manufacturer (who last manufactures, assembles, produces, or grows the goods), seller, exporter, shipper, consolidator, and ship-to party, require legal name, physical address, and a global business identifier: LEI (ISO 17442, 20 characters), D-U-N-S (9 digits), GLN (GS1, 13 digits), or Altana ID, plus the foreign tax identifier in E.O. 14411 Sec. 3(a). Require the LEI parent data (direct and ultimate parent) where one exists. No identifier, no entry. End the voluntary test and make it mandatory (Q24 to Q41).
+
+3. Close the loopholes.
+Split shipments: aggregate by exporter and ship-to party over 30 days, and require formal entry over $2,500 (19 CFR 143.21, 143.22). Relabeling: the manufacturer field names the party that last substantially transformed the goods, and every trading company or intermediary is declared separately. Shell exporters: refuse entries whose exporter identifier does not match the foreign declarant. Low-value e-commerce: declare the marketplace and the final recipient (Q33, Q34), and do not reopen any de minimis path after its repeal on July 1, 2027.
+
+4. Bar LOGINK and similar platforms from CTPAT.
+Add cybersecurity and data-integrity criteria and prohibit covered logistics platforms, including LOGINK, which the notice itself names, no later than 12 months after the final rule. Partners that miss the date lose CTPAT status. Require every importer to declare its booking and tracking platform on each entry (Q35, Q36, Q60, Q61).
+
+5. Mandatory tracing technology.
+Require digitally signed, tamper-evident chain-of-custody data for all CTPAT partners and all designated high-risk goods, open to CBP (Q47, Q53 to Q58). Benefits follow only from verified compliance (Q59).
+
+6. Super intelligence (SI) enforces, people decide.
+Run every filing through SI to match declaration, entry, ISF, manifest, and identifiers, hold mismatches before arrival, and send each hold to an officer. Publish methods and error rates yearly (Q46 to Q55).
+
+7. One firm date and one definition each.
+Effective 180 days after the final rule for all filers, with no phase-in by country, commodity, mode, or size (Q62). Define each party once (Q26, Q27).
+
+8. Complete, tamper-evident records.
+19 U.S.C. 1508(c)(1) requires importers to keep records for five years. CBP should keep its own received records in a complete, permanent, hash-chained log with chain of custody, cross-referenced by identifier across shipments. Let each party see only its own record and correct or appeal errors by written process, so the log stays accurate.
+
+This comment was crafted with super intelligence (SI) support.
+
+Alec Snelling
+California
+Attachments1
+	
+USCBP-2026-1058_v2_maxenforce_addendum
+ Download

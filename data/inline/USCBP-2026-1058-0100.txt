@@ -1,0 +1,10 @@
+Comment
+Dun & Bradstreet (D&B) submits these comments on CBP's Advance Notice of Proposed Rulemaking, Heightened Import Disclosures for Supply Chain Visibility (Docket No. USCBP-2026-1058), issued to advance Executive Order 14411. D&B supports CBP's goals of curbing illegal transshipment, undervaluation, forced labor, and shell-company evasion, and argues that these gaps are fundamentally an identity and data problem.
+
+D&B recommends that CBP require a persistent, independently verified Global Business Identifier (GBI) for the importer of record, manufacturer or producer, shipper or exporter, and seller, and retire the formula-based Manufacturer Identification Code. It also recommends validating importers of record and their beneficial owners, transmitting foreign export documentation with entry filings, and using risk-based review that streamlines treatment for CTPAT members and verified low-risk importers.
+
+To limit burden, particularly for small businesses, D&B advises that any accepted identifier be free or low-cost, persistent, continuously maintained, and mappable to national and global identifiers. It further recommends a phased rollout by risk and burden, and offers to support a voluntary pilot with CBP.
+Attachments1
+	
+Dun and Bradstreet Comment USCBP 2026 1058 Final 1
+ Download

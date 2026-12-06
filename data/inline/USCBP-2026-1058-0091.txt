@@ -1,0 +1,21 @@
+Comment
+Risks of Quishing and QR-Jacking from track and trace solutions utilizing QR-Codes. There are many traceability solutions on the market today, most are only using QR-Codes, datamatrix codes or plain serial numbers as the on product data carrier. With todays AI enabled crime as a service platforms it is a trivial endeavor for counterfeiters and grey market diverters to circumvent these solutions and fool the inspectors. This is how NVIDIA chips ended up in China. Bad actors were able to swap the labels on boxes by simply heating them with hairdryers. I have spent over 20 years providing supply chain security solutions to some of the worlds largest brands and we know first hand that open source technologies like QR-Codes and Datamatix are not able to effectively secure a supply chain. I would urge you to explore technologies like iTRACE 2DMI in helping secure the US supply chains. I have included a number of case studies and White Papers that highlight the effectiveness of our digital solutions in securing the Aerospace and Defense Supply Chains as well as effectively solving problems of supply chain security. These case studies will showcase how we can help prevent unauthorized or substandard products entering the US and provide supply chain visibility without the weaknesses of the open source technologies. The US needs to increase its security posture by deploying technologies that provide a significant barrier to illicit trade activity and allow greater trust and visibility of the supply chain data.
+Attachments4
+	
+iTRACE-White-Paper-Weaponization-of-QR-Codes-04272025
+
+Restricted: Copyrighted
+
+	
+Rolls-Royce White Paper - iTRACE - FINAL-08142023
+
+Restricted: Copyrighted
+
+	
+iTRACE-White-Paper-Fighting-Production-Overrun-12162025
+
+Restricted: Copyrighted
+
+	
+Why-2D-Data-Matrix-Cannot-Provide-Brand-Protection-06242025
+ Download

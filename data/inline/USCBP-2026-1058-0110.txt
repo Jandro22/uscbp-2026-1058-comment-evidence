@@ -1,0 +1,23 @@
+Comment
+Hello,
+
+I submit this comment in my personal capacity as a supply chain planning practitioner and IEEE Senior Member.
+
+In my experience, upstream data changes as it crosses company boundaries. Part numbers, units and quantities are re-keyed or converted at each handoff, and the resulting errors are rarely visible to the importer. Collecting more documents without basic integrity requirements risks giving CBP more records but not more reliable visibility. I recommend four requirements.
+
+1. Declare units and conversions (Q11, Q17). Many quantity differences are legitimate, such as cartons counted against pieces. Structured quantities should carry their unit of measure and any conversion applied, so CBP can separate conversion differences from true discrepancies.
+
+2. Make each value traceable (Q12, Q46, Q48). Each structured element should identify its source document and indicate whether it was copied, converted, or produced by automated extraction or translation, including by AI tools.
+
+3. Allow declared gaps (Q51, Q62). First-tier suppliers often cannot obtain deeper-tier data. Allow fields to be marked "not available" with a reason code, and phase requirements in by tier depth and entity size, so importers are not pushed to fill gaps with estimates.
+
+4. Prefer open identifiers and test first (Q38, Q44, Q55). Accept identifiers with publicly available specifications. Do not treat conformance to a data format as evidence of accuracy. Run a voluntary test measuring how often upstream data reconciles across documents before setting mandates.
+
+These modest requirements would make the contemplated disclosures reliable enough to act on.
+
+Respectfully submitted,
+Omoshola Owolabi
+Attachments1
+	
+CBP-USCBP-2026-1058-Owolabi-final
+ Download

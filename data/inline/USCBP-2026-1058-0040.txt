@@ -1,0 +1,13 @@
+Comment
+In response to Q1, CBP should not require U.S. importers, or their representatives, to submit export declarations that have been provided to foreign customs administrations for the goods they are importing into the United States.
+As a member of the World Trade Organization (WTO), the United States is party to the Trade Facilitation Agreement (TFA). One of the provisions that the United States is credited with proposing is Article 10.2.3 (see below).
+Article 10.2.3 prohibits WTO Members from requiring an original or copy of export declarations submitted to the customs authorities of an exporting Member as a requirement for importation. This TFA Article mirrors restrictions on sharing with foreign governments the information submitted to the U.S. Census Bureau as part of the Electronic Export Information (EEI).
+If the United States begins requiring export declarations submitted to a foreign government, other WTO Members will begin to do the same. Confidential information about U.S. market opportunities will be required to be shared with foreign authorities, probably in electronic format. That data will be readily available for data mining and analysis, thereby jeopardizing U.S. economic security. That is the opposite of the purpose of E.O. 14411 of June 3, 2026.
+Therefore, it is important that CBP regulations uphold the commitment in WTO TFA Article 10.2.3. Do not require U.S. importers to submit foreign export declarations for the goods they are importing into the United States.
+
+WTO Trade Facilitation Agreement
+(https://www.wto.org/english/docs_e/legal_e/tfa_e.htm#fntext-12)
+Article 10:
+2. Acceptance of Copies
+2.3 A Member shall not require an original or copy of export declarations submitted to the customs authorities of the exporting Member as a requirement for importation. [11]
+FTNT: 11 Nothing in this paragraph precludes a Member from requiring documents such as certificates, permits or licenses as a requirement for the importation of controlled or regulated goods.

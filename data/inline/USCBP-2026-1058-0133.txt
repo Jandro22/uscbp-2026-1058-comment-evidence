@@ -1,0 +1,8 @@
+Comment
+U.S. Customs and Border Protection | USCBP-2026-1058 | SignalLink Protocol LLC
+
+Pilot a versioned evidence index for import disclosures. Link the supplier and production-facility declarations for a shipment to referenced documents, identify the party that attested to each record, and retain the reason and approval for material changes. Flag supplier and facility mismatches for targeted review. Let brokers reuse existing references and disclose underlying records through existing authorized channels when required. A signature can identify the attesting party and preserve integrity. Independent checks are still needed to corroborate origin and resolve discrepancies.
+
+Illustration only: if a small importer handles 300 entries per year and reuse saves 10 minutes per entry at $75 per loaded labor hour, gross labor savings are $3,750 per year. With $1,500 in annual incremental costs, this yields $2,250 before one-time costs. Any additional data entry could erase that benefit. Measure broker and importer time together and test a corrected facility declaration against a synthetic transshipment discrepancy. This would help identify a discrepancy that otherwise looks like an ordinary correction while limiting duplicative reporting and protecting commercially sensitive supplier records.
+
+Drew D. Phillips Jr., Founder, SignalLink Protocol LLC

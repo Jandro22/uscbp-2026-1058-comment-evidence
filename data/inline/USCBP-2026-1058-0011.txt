@@ -1,0 +1,2 @@
+Comment
+the CBP should require the contract number and/or purchase order number from the entity purchasing the item(s) in their ACE system as a mandatory field. this will help with identifying which entities are purchasing the item(s) in the Defense Industrial Base (Supply Chain Visibility & Traceability).

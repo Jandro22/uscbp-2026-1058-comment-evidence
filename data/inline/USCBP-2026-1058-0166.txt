@@ -1,0 +1,60 @@
+Comment
+COMMENTS ON DOCKET USCBP-2026-1058 – HEIGHTENED IMPORT DISCLOSURES FOR SUPPLY CHAIN VISIBILITY
+
+Verification of Compliance of Imported Chemicals with the OSHA Hazard Communication Standard
+
+INTRODUCTION
+
+I appreciate the opportunity to provide comments in response to this Advance Notice of Proposed Rulemaking.
+
+I am an independent regulatory consultant to the chemical industry. My professional activities include chemical hazard assessment, preparation of safety data sheets (SDSs) in accordance with the OSHA Hazard Communication Standard (HCS), and evaluation of SDSs supplied by foreign chemical manufacturers. These comments are submitted in my individual professional capacity.
+
+In the context of Section 3(a) of Executive Order 14411, I encourage CBP to consider, in consultation with OSHA, measures to facilitate verification of compliance of imported chemicals with existing US hazard communication requirements.
+
+BACKGROUND
+
+Under the OSHA HCS (29 CFR 1910.1200), chemical manufacturers and importers are responsible for classifying chemical hazards and preparing or obtaining compliant SDSs for hazardous chemicals.
+
+Although the HCS is based on the United Nations Globally Harmonized System (GHS), its requirements differ from those implemented in other regulatory jurisdictions. Consequently, an SDS prepared by a foreign manufacturer does not necessarily satisfy US regulatory requirements, even if written in English and following the internationally recognized 16-section format.
+
+In my professional experience, SDSs supplied by foreign manufacturers frequently fail to satisfy US regulatory requirements. A particularly common deficiency is the absence of a responsible party with a US address and US telephone number. Other deficiencies include inappropriate hazard classifications, omission of US occupational exposure limits, and failure to address hazards specific to the US implementation of the GHS.
+
+There is currently no general mechanism at the point of importation for verifying compliance with these requirements.
+
+PROPOSAL
+
+I propose that CBP, in consultation with OSHA, consider requiring a current, HCS-compliant SDS as a condition of entry for imported hazardous chemicals subject to the SDS requirements of the HCS.
+
+This could be accomplished through electronic submission of an SDS, or reference to a previously submitted SDS, accompanied by a declaration of compliance with applicable HCS requirements.
+
+The requirement should apply irrespective of country of origin or whether the importer of record is classified as a US or foreign importer of record. Where the importer of record is not the party responsible for HCS compliance, the identity of that responsible party should be established.
+
+PHASED IMPLEMENTATION
+
+To minimize administrative burdens, initial verification could be limited to basic documentary requirements:
+
+Availability of an English-language SDS.
+
+Presence of the 16 prescribed section headings in the required order.
+
+Identification of a responsible party, including a US address and US telephone number, in accordance with applicable HCS requirements.
+
+Consistency of the SDS product identifier with the identity of the chemical described in the accompanying import documentation.
+
+Initial implementation would not require CBP to independently evaluate hazard classifications or other scientific information. Importers would nevertheless remain responsible for compliance with all applicable HCS requirements.
+
+Recent advances in artificial intelligence and automated document processing could facilitate these basic verification activities with limited administrative intervention.
+
+Furthermore, it should not be necessary to submit an identical SDS for every subsequent shipment of the same product. Reference to a previously submitted SDS, with resubmission when the document is revised or the responsible party changes, could substantially reduce administrative costs.
+
+A voluntary pilot program covering selected categories of industrial chemicals could precede mandatory implementation. More sophisticated automated screening could subsequently be considered, with potentially significant deficiencies referred to OSHA for technical assessment.
+
+BENEFITS AND CONCLUSION
+
+The proposed approach would improve accountability for imported chemicals, enhance protection of US workers, and promote equitable treatment of domestic manufacturers and importers with respect to regulatory compliance costs.
+
+Importantly, this proposal would not establish new substantive hazard communication requirements. Rather, it would establish a mechanism for verifying compliance with existing requirements. Importers currently relying on noncompliant SDSs supplied by foreign manufacturers would be required to obtain or develop US-compliant versions.
+
+I respectfully request that CBP consider this proposal as part of its broader initiative to strengthen customs enforcement and improve supply chain visibility.
+
+Thank you for your consideration.

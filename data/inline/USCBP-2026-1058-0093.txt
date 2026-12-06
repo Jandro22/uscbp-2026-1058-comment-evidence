@@ -1,0 +1,20 @@
+Comment
+Overhaul appreciates the opportunity to comment on CBP's ANPRM, Heightened Import Disclosures for Supply Chain Visibility (USCBP-2026-1058). Overhaul is a supply chain visibility and risk management company that protects high-value and high-risk cargo. We pair real-time shipment tracking with 24/7 Global Security Operations Centers and an intelligence team focused on cargo theft, freight fraud and organized crime. On customs documentation questions (Q1-Q44), we defer to importers, brokers and trade counsel. Our key positions are:
+
+1. Protect the data (Q29, Q32, Q34, Q41, Q63). This is our primary concern. Overhaul recorded 2,576 U.S. cargo thefts in 2025, up 16%, and deceptive pickups rose 35%. Detailed party, product and routing data is exactly what organized theft rings exploit. New data elements should be exempt from public disclosure and kept off public manifests, with strict access controls and audit logging. Exposure of this data should be counted as a cost of the rule.
+
+2. Take a risk-based approach (Q3, Q19-Q21, Q47). Requirements should be weighted toward high-risk commodities and lanes rather than applied across the board. Our intelligence points to semiconductors and AI or data-center hardware, pharmaceuticals, finished vehicles and auto parts, and metals. High-risk designations should be shared confidentially so they don't steer criminals toward that cargo.
+
+3. Use in-transit evidence (Q12, Q22, Q44, Q54). Declarations show what was claimed; telemetry shows what actually happened. Location, route deviation, door and tamper events, dwell, and carrier and driver identity checks can corroborate declared origin and routing and detect transshipment. Tamper-evident digital documents can address altered bills of lading.
+
+4. Stay technology-neutral and opt-in (Q46-Q49, Q58). We oppose a single prescriptive technology mandate. CBP should set outcome-based criteria and offer a standards-based, opt-in API that lets importers authorize their tracing provider to share verified custody events with ACE. Overhaul is device- and data-agnostic and would welcome taking part in a CBP pilot.
+
+5. Strengthen CTPAT (Q14, Q57, Q59-Q61). Enhanced tracing should be required for the top tier or for designated high-risk goods, and encouraged elsewhere. Partners that share verified visibility data should earn fewer exams, front-of-line processing and reduced documentation. We support adding cybersecurity and data-integrity criteria and restricting covered logistics platforms such as LOGINK.
+
+6. Count the benefits (Q62, Q64). Visibility tools deter theft, speed recoveries, protect critical goods and strengthen law enforcement collaboration. Overhaul estimates U.S. cargo theft losses reached $725M in 2025, a figure understated by under-reporting. We recommend phase-in periods and incentives over mandates.
+
+Overhaul welcomes continued collaboration with CBP. www.over-haul.com
+Attachments1
+	
+23 NOV 2026 CBP_Supply_Chain_Visibility_ANPRM_Overhaul_Positions
+ Download

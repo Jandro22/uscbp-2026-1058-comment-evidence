@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.env
+census.env
+data/comtrade/
+data/attachments/
+data/text/

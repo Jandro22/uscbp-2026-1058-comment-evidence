@@ -1,0 +1,34 @@
+Comment
+See attached file(s)
+This is a long overdue regulation.
+Firstly, export and import documentation should be the same. We are dealing with the same cargo, tariff number, same
+quantity, same everything. The difference is the purpose for which the data is used. SAD - SIngle Administrative Documents - comes in eight copies, each being assigned to different use - but it is the same 54 data fields.
+
+Therefore, documents should be prepared at the point of loading, where any weighing and other checks shouls be performed by the Customs.Once this is completed, the container/load will be sealed with an electronic seal -ISO 1772 and ISO 18185 compliant - and
+
+1.All the documents, in electronic format, MUST be sent to both the US and Canadian/Mexican Customs (as the case may be),
+Simultaneously,
+In advance of the truck's or railcar's arrival to the Border Post (2 hours prior).
+
+While en route, cargo and trucks should be monitored via a chose RTLS system.
+The Risk Management analysis will be completed BEFORE truck arrives at its Border Post, by both the exit as well as by the Entry coyntry Customs.
+
+Once it arrives at the Border Post,
+1. the truck and all its documentare electronic packet will be recognized by the ALPR system - please see the attached file - and
+2. the Primary inspection eill be completed. Thanks to the Risk Analysis having been already completed, this will be a quick verification.
+3. If anything risky is doscovered at any stage, the truck/railcar will be sent to the Secondary Inspection,
+
+As for the identification, I hope you already have positive results from the pilot with the Global Legal Entity Identifier. This should
+become mandatory for all parties invloved.
+Please note that this alphanumeric code - ISO 18444 - also reveals if and how are parties related -
+which is very important for Customs analysis.
+
+With best wishes,
+
+Radomir Djuric
+Trade Facilitation Consultant
+
+Attachments1
+	
+ANPR System
+ Download

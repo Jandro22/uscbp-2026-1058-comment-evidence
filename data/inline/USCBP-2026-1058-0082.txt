@@ -1,0 +1,26 @@
+Comment
+Jac. Vandenberg, Inc., a U.S. importer and distributor of fresh produce, supports CBP’s efforts to detect illegal transshipment, undervaluation, and other forms of customs evasion. We urge CBP to avoid a blanket requirement for importers of record to obtain, retain, or submit the foreign export declaration for every shipment. We also oppose routine randomized submission backed by universal retention, which imposes the same collection and archiving burden.
+
+Access and authenticity
+
+A U.S. importer may have the commercial invoice, packing list, and bill of lading without having access to the foreign customs system or the declaration actually lodged with that authority. The exporter may need to go through its customs broker to retrieve the filed version and any amendments. Access can depend on local rules, account permissions, and the handling of confidential commercial information. Lead times can vary, and importers need access to official records or another reliable means to verify that a copy reflects the final filing.
+
+Reconciliation and enforcement value
+
+Differences in value, quantity, classification, and party names may reflect legitimate differences in what the two countries ask filers to report. For example, a foreign filing may show a statistical export value or a figure in local currency, while the U.S. entry reflects the value determined under U.S. customs rules. One foreign declaration may also cover a consolidated load that corresponds to several U.S. entries. A grower, packer, and exporter may each be a different entity. Each comparison requires understanding the fields and matching the underlying records.
+
+An authenticated declaration can help when CBP has a specific question about a shipment. Collecting importer-supplied copies for every entry would often repeat information already available through commercial and transport records while generating discrepancies that require explanation. The volume of routine mismatches could divert CBP staff time from cases with stronger indicators of evasion. A discrepancy can justify follow-up in context, and CBP should allow importers to explain it with the underlying records before drawing an adverse inference.
+
+Cost and impact on fresh produce
+
+Exporters and their brokers would retrieve filings and amendments. Importers and U.S. brokers would have to match them to entries, review unfamiliar fields, arrange translations as needed, resolve discrepancies, and archive the relevant version. Even a retention-only rule would impose much of that work. The per-entry burden could be particularly difficult for smaller importers, brokers, and seasonal suppliers to absorb.
+
+Tying submission to cargo release could shorten the remaining shelf life of fresh produce, cause missed delivery appointments, and increase storage, refrigeration, or demurrage charges. Delays could also lead to markdowns or product loss, even when the U.S. entry is accurate and supported by existing records.
+
+A targeted approach
+
+We recommend that CBP use risk-based requests when a foreign export declaration would help resolve a specific question about origin, routing, value, or another material entry fact. CBP can begin with the commercial and transport records available to the importer and, where appropriate and available, use customs-to-customs cooperation to verify what an exporter actually filed. If CBP requests a declaration, it should identify the entry and the information needed, allow reasonable time to obtain the record, and consider supporting evidence when the declaration is unavailable. For perishable cargo, CBP should ordinarily conduct this review after release when its legal and enforcement needs permit.
+
+Before proposing any broad collection or retention requirement, CBP should test whether the declaration produces actionable findings beyond those obtainable from existing records and targeted requests. Any pilot should compare incremental enforcement findings, routine discrepancies requiring review, staff time on both sides, document availability, and effects on release times for perishables. On the present record, we see insufficient benefit to justify collection or retention across all entries.
+
+Thank you for considering these comments.

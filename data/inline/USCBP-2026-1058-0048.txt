@@ -1,0 +1,44 @@
+Comment
+Comments of Ron Capranos, President, SHIP8 Inc., on CBP's ANPRM, Heightened Import Disclosures for Supply Chain Visibility (Docket No. USCBP-2026-1058). Full comments, with Exhibit A (The Account Is Not the Identity) and Exhibit B (Proposed E-Commerce Trade Fraud Investigative Framework), are attached.
+
+Thank you for the opportunity to comment. These comments draw on more than 35 years in manufacturing, international sourcing, importing, transportation, third-party logistics and ecommerce fulfillment, including my current role leading SHIP8, a U.S.-owned 3PL with 3.5 million sq ft on the East and West coasts. I have seen firsthand how trade fraud and customs noncompliance harm American businesses and workers when noncompliant competitors gain unfair cost advantages.
+
+CENTRAL RECOMMENDATION
+CBP should use heightened import disclosure requirements not simply to collect more information about the Importer of Record, but to identify, connect and verify the parties actually exercising meaningful operational, financial and logistical control over imported commerce.
+
+The IOR should remain a cornerstone of customs compliance. But modern commerce can involve a manufacturer, exporter, marketplace seller, IOR, broker, forwarder, online marketplace, payment intermediary, fulfillment center and last-mile network. Some of these parties change frequently; others persist across millions of transactions. CBP should be able to see those relationships.
+
+IDENTIFY -> CONNECT -> VERIFY -> ENFORCE
+Identify the meaningful parties. Connect them across entries, sellers, marketplaces, payments and logistics. Verify representations against independent data. Enforce against the parties actually responsible.
+
+WHY IT MATTERS
+ATEN case studies (Charlotte Pipe, Plews & Edelmann, M&B Metal Products, KCMA) show U.S. companies winning trade cases while evasion continues through replacement entities and new countries of origin. Exhibit A shows that a verified seller account or legal entity can still fail to reveal the economic operator: the product, listing, reviews, brand, inventory and payment relationships persist while the account or entity changes. A verified account is not a resolved economic identity.
+
+PRIORITY RECOMMENDATIONS
+1. Persistent entity identification. Replace or supplement the MID with verifiable identifiers and entity resolution that recognize the same and related parties across transactions.
+2. Link entries to attributes that persist across seller changes: marketplace product ID (e.g., ASIN), marketplace seller ID, beneficial owner of the selling entity, U.S. fulfillment destination and ultimate recipient of sales proceeds.
+3. Marketplace-to-customs traceability. Identify the marketplace and seller for marketplace-facilitated imports and link fulfillment inventory to the customs entry, as Amazon's EU MRN/EORI requirements already do.
+4. Foreign export reconciliation. Transmit standardized core export data and the foreign declaration reference number with entry, retain full records for request, and verify government-to-government, consistent with WTO TFA Articles 10.2.3 and 12.
+5. AI-assisted risk analysis, including valuation anomaly screening against marketplace and historical data, with human review before enforcement.
+6. Confirm the goods match the declaration. Identifiers and credentials confirm records, not goods; pair them with risk-based physical checks.
+7. Protect legitimate 3PLs and intermediaries from automatic liability for information outside their knowledge or control.
+8. Avoid broad exemptions based on shipment value, and base any small-business accommodation on the resolved economic operator, not the nominal account.
+9. Evaluate a 10-year retention period for core foreign export records.
+10. Create a structured, EAPA-like process with defined timelines for reporting evasion of Section 301, Section 232 and other duties.
+11. Align future accountability with operational control and economic reachability, including bonding or financial security where responsible parties lack meaningful U.S. presence.
+
+CBP should be able to see the same supply chain that commercial participants see. That would make it far harder to conceal origin, undervalue goods, rotate importers or exploit shell companies, while letting compliant trade move faster.
+
+Respectfully submitted,
+Ron Capranos
+President, SHIP8 Inc.
+Attachments3
+	
+CBP_ANPRM_SUPPLY_CHAIN_VISIBILITY_COMMENTS_USCBP-2026-1058_Ron_Capranos_10.16.2026
+ Download
+	
+Exhibit B - E-Commerce Trade Fraud Investigative Framework USCBP-2026-1058
+ Download
+	
+Exhibit A - The Account Is Not the Identity - Multi Account Research USCBP-2026-1058 Public version
+ Download

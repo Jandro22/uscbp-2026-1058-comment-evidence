@@ -1,0 +1,60 @@
+Comment
+PUBLIC COMMENT
+U.S. Customs and Border Protection
+Docket: USCBP-2026-1058
+Heightened Import Disclosures for Supply Chain Visibility
+RIN: 1685-AA47
+
+Submitted by Drew D. Phillips Jr.
+Founder, SignalLink Protocol LLC
+CAGE: 16WJ1 | UEI: TNKDPWGE7M43
+Website: https://aiprov.org
+Date: November 19, 2026
+
+Dear CBP:
+
+SignalLink Protocol LLC develops experimental provenance, cryptographic evidence-integrity, and anomaly-detection prototypes. We offer technology-neutral recommendations addressing Questions 11, 12, and 13 concerning reconciliation, document integrity, and verification with foreign customs administrations.
+
+QUESTION 11 — RECONCILIATION AND SUPPORTING EVIDENCE
+
+Preserve original export documents alongside structured data extracted from them. Record document identifiers, source, receipt time, relevant shipment references, processing versions, and transformation history.
+
+When export and import records differ, retain both values and the documented explanation rather than silently replacing one value. Distinguish legitimate differences in valuation, classification, currency, units, timing, or translation from unresolved discrepancies.
+
+Any automated reconciliation should produce a reviewable exception record showing the discrepancy, supporting documents, decision, and responsible reviewer.
+
+QUESTION 12 — DETECTING DOCUMENT MODIFICATION
+
+A hash computed only after an importer receives a document cannot establish that it matches the document originally filed with a foreign authority.
+
+Where feasible, compare the received document against an authenticated reference obtained from the originating authority or an authorized filing system. Evidence could include a verifiable digital signature, an authenticated filing receipt tied to the document digest, or an authorized verification response.
+
+Preserve the original file bytes. Record later conversions, translations, and redactions as separate versions linked to the original.
+
+Specify how verification handles key compromise, certificate expiration or revocation, unavailable reference systems, and incomplete evidence. Results should distinguish verified matches, detected mismatches, and indeterminate cases.
+
+A matching hash establishes consistency with the referenced bytes. It does not independently establish the truth of the goods description, origin, valuation, or other underlying assertions.
+
+QUESTION 13 — AUTHENTICITY VERIFICATION
+
+Consider authorized, standards-based verification with foreign customs administrations where legally and operationally feasible. Define permitted access, response formats, trust relationships, correction procedures, and handling of unavailable verification services.
+
+Protect commercially sensitive information through data minimization, access controls, appropriate retention, and audit records. Avoid requiring public disclosure of sensitive supply-chain records.
+
+IMPLEMENTATION AND EVALUATION
+
+Begin with bounded synthetic or voluntary tests. Include altered documents, replayed receipts, mismatched shipments, missing records, revoked credentials, and legitimate amendments.
+
+Measure detection accuracy, false alarms, verification time, manual review burden, integration costs, and accessibility. Provide practical options for small businesses and avoid dependence on a single proprietary vendor.
+
+These recommendations describe an evidence methodology. SignalLink does not claim that its prototypes have been deployed or independently validated in customs operations, and makes no claim of CBP endorsement.
+
+Thank you for considering these recommendations.
+
+Respectfully,
+Drew D. Phillips Jr.
+Founder, SignalLink Protocol LLC
+CAGE: 16WJ1 | UEI: TNKDPWGE7M43
+https://aiprov.org
+
+“Even your house was born on your foundation.”

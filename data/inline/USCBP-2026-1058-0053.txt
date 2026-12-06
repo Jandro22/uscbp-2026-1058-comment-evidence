@@ -1,0 +1,17 @@
+Comment
+Comment of Victor Khalif, independent inventor
+
+1. Verify the physical handover, not only the documents. The ANPRM rightly seeks better visibility into parties and documentation. But public enforcement cases show that illicit goods often travel with plausible paperwork: 27,648 counterfeit perfumes seized by Uruguayan customs carried holograms and QR codes; in the UK SFO case, over 60,000 aircraft engine parts were sold with forged Authorised Release Certificates; the MHRA seized £2M of counterfeit weight-loss pens. Data disclosure alone does not confirm that the goods presented at a handover are the goods that left the origin.
+
+2. Recommendation. I respectfully suggest that CBP, when it considers innovative technical solutions for tracing, recognize technologies that give a binary result at each physical custody transfer. Such a check would confirm that the cargo and the carrier, driver and documents presented match what was recorded at the origin.
+
+3. Keep the burden low, especially for small businesses. Requirements should be technology-neutral and outcome-based. They should permit stateless overlays that need no new hardware, no capital expenditure and no replacement of existing systems.
+
+4. Interoperability. Results of handover checks should be exportable to CBP in a simple, standard form (match or mismatch, time, location, parties), so that they can feed targeting without new data silos.
+
+I appreciate the opportunity to comment.
+
+Sources:
+https://www.aduanas.gub.uy/innovaportal/v/28895/1/innova.front/fueron-incautados-mas-de-27600-perfumes-en-presunta-infraccion-marcaria.html
+https://www.gov.uk/government/news/sfo-secures-4-year-prison-sentence-for-aircraft-parts-fraud
+https://www.gov.uk/government/news/counterfeit-weight-loss-pens-worth-2-million-seized-by-mhra-and-west-mids-police

@@ -1,0 +1,32 @@
+Comment
+U.S. Customs and Border Protection - Docket USCBP-2026-1058 - Comment of FlowStop Industries Inc (importer of record) and FlowStop Industrie SAS (exporter, Perpignan, France)
+
+Our profile: we are a small business selling FlowStop flood barriers (HTS 3926.90.75) to U.S. homeowners and businesses. Barriers are produced by a contract manufacturer in Tunisia, stored and packed in France, then shipped by express courier as individual parcels directly to U.S. end customers. Most shipments are low-value (typically under USD 2,500) and are cleared by the express carrier acting as customs broker. Commercial invoices are filed electronically (paperless) with the carrier, per parcel, showing country of origin and HTS code. We are also setting up a U.S. production site. We support CBP's goal of fighting undervaluation and illegal transshipment, but ask that new requirements be risk-based and proportionate for small importers.
+
+Q1-Q2, Q4, Q8 (foreign export documentation): We recommend a recordkeeping requirement rather than systematic transmission at entry. Systematic submission of every foreign document would add cost and delay to each small parcel with little enforcement value for low-risk, transparent supply chains. The IOR should remain responsible for retaining records and producing them on request, using the existing 5-year retention period of 19 U.S.C. 1508 rather than a new one.
+
+Q3, Q20: Randomized or risk-targeted requests are a good compromise, provided importers get a reasonable response time (e.g., 30 days) to collect documents from foreign partners.
+
+Q5, Q11: Reasonable care is the appropriate standard. The IOR cannot certify the content of a document filed by a third party with a foreign administration; it can only check consistency with its own invoice and explain differences (Incoterms, freight, insurance, currency, transfer pricing).
+
+Q9-Q10 (multi-country chains): Our case illustrates a legitimate pattern that rules must not penalize: goods of Tunisian origin are exported from France (EU export declaration), not from the country of origin. CBP should clearly define which "foreign export documentation" applies (country of last export vs. country of origin) and accept origin evidence such as manufacturer declarations and supplier invoices when the origin country is not the export country.
+
+Q15-Q16: The most readily available and reliable documents for us are the commercial invoice, packing list and the electronic export declaration from the EU export system. Certificates of origin are not routinely issued for our goods. Obtaining documents from an upstream foreign manufacturer typically takes several days to a few weeks.
+
+Q17: Accept documents in their original language, with key data fields (value, quantity, HTS, origin, parties) provided in English.
+
+Q18, Q62-Q63 (costs for small businesses): Per-shipment transmission of export documents would require IT integration with carriers and brokers, extra broker fees per entry, and staff time for each parcel. For a small company shipping individual parcels, these fixed costs per shipment are disproportionate to shipment value. We ask for: (1) exemption or simplified treatment for informal/low-value entries; (2) a de minimis value threshold for documentation requirements; (3) an implementation period of at least 18-24 months, longer for small entities; (4) phase-in through a voluntary test first.
+
+Q24-Q28 (MID and identifiers): We do not use the MID for business purposes. Replacing the MID with full name and address of the manufacturer, shipper and exporter is acceptable if fields are clearly defined. Definitions must cover the case where manufacturer (Tunisia) and exporter/shipper (France) are different entities in different countries.
+
+Q32: Manufacturer identity is commercially sensitive for small brands. Data provided to CBP must be protected from public disclosure (including through manifest data publication).
+
+Q39-Q41 (GBIs): Small foreign manufacturers often do not have a D-U-N-S, LEI or GLN. A mandatory GBI should not be required at entry for small entities; foreign VAT/EORI numbers, which already exist, would be simpler. In the EU, the EORI number is a natural identifier for exporters.
+
+Q47, Q51 (technology): Traceability tools must remain optional and affordable for small businesses. Simple, free solutions (e.g., an ACE portal upload on request) would be more realistic than paid third-party platforms.
+
+Q14, Q59: Mutual recognition with the EU Authorised Economic Operator (AEO) program should give equivalent benefits (reduced documentation, fewer requests) to EU exporters holding AEO status.
+
+Q64 (benefits): Clear rules on origin and parties would protect compliant importers against competitors who undervalue or misdeclare origin, which we support.
+
+Contact: Gregory Mouly, Production & Operations Director, FlowStop

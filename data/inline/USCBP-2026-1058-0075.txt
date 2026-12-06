@@ -1,0 +1,19 @@
+Comment
+Submitted by Aaryan Bista, founder, Falmoran (Kathmandu, Nepal)
+
+I build software that classifies imported goods and works out every US duty layer, and I export from Nepal. My comment draws on both sides: the importer who must disclose and the small foreign supplier who holds the facts. I offer five practical points.
+
+1. Every fact should carry who stated it and when. An importer usually cannot verify upstream facts (material, maker, origin of inputs) itself; only the party that knows can state them. A disclosure regime works best if each fact is recorded with the party who stated it, their role, and the date. Then CBP can see not only what was declared, but who stands behind each part of it.
+
+2. “Not known” should be a permitted, recorded answer. If a rule forces a value into every field, importers and suppliers will fill gaps with guesses. Guessed data looks the same as true data and makes targeting worse. I suggest allowing a fact to be marked “not known”, with whom it was requested from and when. An honest gap is more useful to CBP than a confident error. In my own work, a system that refuses to classify until the missing fact is supplied has proved more reliable than one that assumes.
+
+3. Records should be reproducible as of the filing date. Tariff rules and supplier facts change. If the facts and the rules applied are stored with a fingerprint at the time of entry, CBP and the importer can later show exactly what was known when the entry was filed. This protects honest importers and makes later changes visible.
+
+4. Small suppliers need a simple way to answer. Many suppliers in countries like Nepal are small workshops without export software. Requirements will be met more reliably if a supplier can answer one specific question at a time, on a phone, without creating accounts, and upload a document when asked. I suggest a phase-in for small suppliers and small-value entries, and that CBP accept structured statements made directly by the supplier.
+
+5. Confidentiality by need, and transport data as evidence, not fact. Deeper-tier data reveals sourcing relationships. Each party should see only what it needs, and suppliers should be able to state facts without the importer’s other partners seeing their identity. Separately, ship position data (AIS) can be spoofed or switched off, so transport data used for verification should be treated as evidence with a level of confidence, not as a proven fact.
+
+Thank you for the opportunity to comment.
+
+Aaryan Bista
+Falmoran

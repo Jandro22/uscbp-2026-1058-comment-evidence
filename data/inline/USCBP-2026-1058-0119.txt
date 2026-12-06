@@ -1,0 +1,25 @@
+Comment
+Preserving Evidence Integrity in Digitally Enabled Supply Chain Traceability
+
+Public Comment - USCBP-2026-1058
+RIN 1685-AA47
+
+I respectfully submit the following technical observations in response to Questions 44, 48, 53, 54, and 55 of the advance notice of proposed rulemaking.
+
+1. Distinguish record authenticity from factual accuracy.** A cryptographically authenticated record establishes certain properties of its origin and integrity, but does not independently establish that every assertion contained in the record is accurate. Future requirements should preserve this distinction.
+
+2. Preserve evidence provenance.** Interoperable data exchanges should retain relevant source identifiers, timestamps, schema versions, validation status, and documented correction history. A transformation between systems should not silently change the evidentiary meaning of a record.
+
+3. Preserve uncertainty in AI-assisted assessments.** AI-generated assessments should distinguish verified information, inferred relationships, conflicting records, and unavailable evidence. Model confidence should not substitute for independently established factual accuracy.
+
+4. Support transparent discrepancy resolution.** Where records supplied by different parties conflict, the applicable administrative process should provide a documented mechanism for clarification, correction, and review without treating every discrepancy as evidence of misconduct.
+
+5. Minimize unnecessary implementation burden.** CBP should consider technology-neutral requirements that permit reuse of existing verified records, protect confidential business information, and accommodate organizations with different technical resources.
+
+These recommendations concern administrative data quality, software assurance, and evidentiary traceability. They do not propose new enforcement authorities or claim operational validation of a particular technology.
+
+Respectfully,
+
+Burak Oktenli, MBA
+Independent Researcher
+ORCID: 0009-0001-8573-1667

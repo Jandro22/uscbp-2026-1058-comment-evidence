@@ -1,0 +1,24 @@
+Comment
+I appreciate the opportunity to comment on CBP’s Advance Notice of Proposed Rulemaking concerning Heightened Import Disclosures for Supply Chain Visibility.
+
+I support CBP’s objective of improving supply chain visibility and strengthening risk-based enforcement. However, based on my experience working with smaller U.S. importers, I am concerned about requiring importers to obtain and authenticate documentation filed with foreign customs authorities.
+
+Smaller importers already face significant challenges obtaining complete and accurate information from overseas suppliers. Unlike large importers, they may have limited purchasing power, limited compliance resources, and little contractual leverage over their suppliers. Requiring them to obtain an official document filed by a foreign party with a foreign government could create an obligation that is not entirely within the U.S. importer’s control.
+
+This is particularly important when considering authentication. Even when a foreign supplier provides a copy of an export declaration, how can the U.S. importer independently establish that the document is identical to what was actually submitted to the foreign customs authority and has not subsequently been altered?
+
+I encourage CBP to consider obtaining foreign export declaration data closer to its authoritative source.
+
+CBP already has an electronic government-to-government model through eCERT, under which participating foreign governments transmit certain official certificate or license data electronically for validation against U.S. import information. CBP should evaluate whether this concept can be expanded to foreign export declaration data.
+
+Under such a model, participating foreign customs authorities could transmit relevant export declaration data electronically to CBP. The U.S. importer could provide the corresponding foreign declaration or reference number through ACE where reasonably available. CBP could then electronically reconcile the foreign-government data with information reported on the U.S. entry.
+
+This approach could also complement CBP’s growing use of advanced analytics and AI for risk-based targeting. Rather than requiring every importer to manually obtain, authenticate, and reconcile a foreign-government document, CBP could identify meaningful discrepancies between authoritative datasets and focus enforcement resources on transactions presenting greater risk.
+
+A discrepancy itself should not necessarily be treated as evidence of noncompliance. Foreign export declarations and U.S. customs entries may be prepared under different legal requirements, valuation methodologies, classification systems, timing conventions, or reporting requirements. Where discrepancies exist, they can serve as risk indicators and, where appropriate, trigger further review.
+
+This approach could provide several benefits: more reliable data directly from the source, greater ability to authenticate foreign-government information, improved targeting, and reduced compliance burden on legitimate U.S. importers, particularly small and midsize businesses.
+
+The same principle should guide CBP’s broader supply chain visibility initiative: where reliable information already exists with an authoritative source, technology should be used to validate and connect that information rather than requiring importers to recreate the information or authenticate records they do not control.
+
+CBP’s objective of greater supply chain visibility is important. The challenge is achieving that visibility without unintentionally creating barriers for legitimate smaller importers. Government-to-government data exchange, integrated with ACE and CBP’s analytical capabilities, deserves consideration as an alternative to placing the full burden of obtaining and authenticating foreign-government records on the importer.

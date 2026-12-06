@@ -1,0 +1,29 @@
+Comment
+Docket: USCBP-2026-1058 (RIN 1685-AA47)
+Document: FR Doc. 2026-17926, Advance Notice of Proposed Rulemaking, "Heightened Import Disclosures for Supply Chain Visibility"
+Commenter: Mandy-Lynn Aitken, Founder, XFACTOR
+Date: 5 November 2026
+
+I submit this comment as a practitioner. I have worked for 30 years on both sides of the supply-chain audit, I am the author of Chain Disruption: Lurking in the Shadows, and my method is recognized as a Best Practice by U.S. Customs and Border Protection and the Canada Border Services Agency. I am the founder of XFACTOR, which builds supplier verification and compliance software; I disclose that interest openly. I write from Canada, where much of my work concerns manufacturers, exporters and non-resident importers who ship to the United States.
+
+My five core positions follow, keyed to CBP's question groups.
+
+1. One verified record per party (Q24 to Q45). The MID is derived, not verified. I recommend replacing it with one authoritative record for each producer, shipper, seller and exporter: full legal name, the physical production address, a national business or tax identifier, and the owning or controlling party. Foreign parties should be permitted to maintain their own registered record with CBP, verified and re-verified on a cadence and whenever something changes, and each entry should reference it. CBP's notice on the accuracy of importer of record data on CBP Form 5106 (FR Doc. 2026-16911) is the right model: one record per party, accurate and complete, which CBP verifies and can void. Ownership data should be held under confidentiality protection.
+
+2. Foreign export documentation as system-held records (Q1 to Q18). Export documents should be accepted as machine-readable, system-held records produced on request, not as more paper per shipment, and phased in, with submission at entry limited to designated high-risk categories. The Canadian case must be handled explicitly: most goods exported from Canada to the United States need no CBSA export declaration, and CUSMA origin certification has no prescribed form. A blanket rule would ask Canadian exporters for a document that does not exist; the rule should accept a statement to that effect in the party record.
+
+3. Tracing for CTPAT partners (Q46 to Q61). I would not require all CTPAT partners to adopt a specific tracing technology. Partners should hold their business partner verification in a system that can produce it on request, and any tracing requirement should build on the security profile already held in the CTPAT Portal rather than duplicate it. A reasonable sequence is a voluntary test, then a condition of Tier 3, then a pathway for Tier 2. Technology proves who made an entry and that it has not changed; only verification behind the record proves it was true.
+
+4. Burden and phase-in (Q62 to Q64 and the Section III phase-in question). By my count, properly vetting, verifying and managing one supplier by hand takes 30 to 50 hours a year. For a mid-sized importer: 300 suppliers × 30 hours = 9,000 hours; 500 suppliers × 50 hours = 25,000 hours, or roughly 5 to 14 full-time people. That is not feasible by hand. The regime must accept system-held proof and must phase in. My recommendation is a phase-in of no less than twelve months after the final rule for small and non-resident importers.
+
+5. Non-resident importers (Q14 and phase-in). Canadian non-resident importers are eligible CTPAT partners and have just completed registration under the CBSA's CARM system. Aligning definitions with CARM, Partners in Protection and Canada's Bill S-211 forced labour and child labour reporting would let one verified record serve all of them, and acceptance of the same record by the CBSA under mutual recognition would let one verification serve both programs.
+
+The full comment, with responses to 35 of the 64 questions, is attached. I would welcome the opportunity to meet with CBP staff to discuss it.
+
+Respectfully submitted,
+Mandy-Lynn Aitken
+Founder, XFACTOR
+Attachments1
+	
+2026-11-05-XFACTOR-Comment-USCBP-2026-1058
+ Download

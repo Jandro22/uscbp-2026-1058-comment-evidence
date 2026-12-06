@@ -1,0 +1,22 @@
+Comment
+Dear Sir or Madam:
+
+I appreciates the opportunity to comment on U.S. Customs and Border Protection's (CBP) initiative to strengthen customs information transparency and enforcement. We are a U.S. importer that has long relied on products sourced from several Asian countries. We also purchase these goods as consumers in the U.S. market. We share CBP's goal of a compliant, secure, and fair trade environment, and we support efforts to reduce unlawful or gray-area practices. However, we believe that achieving the right outcome depends as much on a practical and fair enforcement process as it does on the policy objective itself. We respectfully offer the following observations and recommendations.
+
+1. Structural Differences in Foreign Export Data Make Full Reconciliation Unreliable
+
+As we understand it, the initiative contemplates connecting or reconciling U.S. import data with the export data of trading partner countries. While this approach appears reasonable in principle, it faces significant practical obstacles. Export declaration procedures, data fields, and reporting standards vary considerably among Asian countries. Tariff classifications often diverge beyond the harmonized six-digit level. Export values may be reported on different bases, such as FOB versus CIF, and in different currencies and exchange-rate conventions. Timing between export and import declarations also differs.
+
+In addition, many exporting countries maintain export tax rebate programs, local industrial incentives, and regional business policies. These programs can affect how exporters declare goods and values in their own jurisdictions, for reasons entirely unrelated to U.S. customs compliance. As a result, discrepancies between foreign export records and U.S. entry data are frequently the product of legitimate legal and administrative differences rather than evidence of misconduct. A requirement that bilateral data be fully consistent would therefore not be a reliable or accurate indicator of compliance.
+
+2. Importers Often Lack Access to Upstream Information
+
+Many U.S. importers, particularly small and medium-sized enterprises, source products through third-party trading companies, sourcing agents, or distributors. In these arrangements, the importer has no involvement in the foreign manufacturer's export declaration and no practical means of obtaining or verifying it. Holding importers responsible for data they neither create nor control would impose an obligation that cannot reasonably be met, even by companies acting in complete good faith.
+
+3. Supplier-Provided Data Cannot Be Independently Verified
+
+Requiring foreign suppliers to furnish export documentation does not ensure that the information is authentic or accurate. U.S. importers have no authority to audit foreign government records or compel disclosure from overseas parties. A documentation requirement of this kind risks producing paperwork that satisfies a formal requirement without improving the actual reliability of the data, while shifting legal exposure onto importers who have no way to confirm what they receive.
+
+4. Compliance Costs Would Undermine U.S. Business Competitiveness
+
+New data-collection and reconciliation obligations would substantially increase costs for foreign suppliers, who would inevitably pass those costs on to U.S. importers. For small and medium-sized businesses operating on narrow margins, these added expenses could weaken their competitiveness in the domestic market. Ultimately, these costs would also reach American consumers through higher prices. We are concerned that the cost of implementation may significantly outweigh the measurable enforcement benefit.

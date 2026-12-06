@@ -1,0 +1,4 @@
+Comment
+I disagree with this requirement. Differences between foreign export declarations and U.S. import values can occur for many legitimate reasons, including different customs regulations, valuation methods, exchange rates, timing, and normal commercial adjustments.
+
+U.S. importers should be responsible for accurately reporting and supporting their declared import value, but they cannot control how independent foreign suppliers report transactions under their own countries’ laws.
