@@ -61,7 +61,7 @@ gap = ln(US-reported imports) - ln(partner-reported exports) - ln(1/(1-F)), with
 
 ## Limitations
 
-HS2 chapter aggregates are far smoother than shipment-level records. There is no ground truth on evasion, so the enrichment test measures selectivity, not accuracy. China's post-2018 shift mixes tariff, VAT-rebate, valuation, and routing effects. The sampling simulation uses synthetic data. LEI counts cover all legal entities, not only manufacturers. Coverage-matrix triage is by regular expression followed by reading flagged passages, not a full read of every page.
+HS2 chapter aggregates are far smoother than shipment-level records. There is no ground truth on evasion, so the enrichment test measures selectivity, not accuracy. China's post-2018 shift mixes tariff, VAT-rebate, valuation, and routing effects. The sampling simulation uses synthetic data. LEI counts cover all legal entities, not only manufacturers. For the docket review, all 166 comments and their attachments were extracted and searched with targeted patterns, every flagged passage was read, and the four scanned attachments were read visually (see Appendix A of the comment).
 
 ## Citation
 
